@@ -33,9 +33,9 @@ import kidsPixel from "@/assets/kids-pixel.png";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
-export type Category = "All" | "Men" | "Women" | "GENZ G" | "Boys" | "Girls" | "Kids";
+export type Category = "All" | "Men" | "Women" | "GEN G" | "Boys" | "Girls" | "Kids";
 
-const categories: Category[] = ["All", "Men", "Women", "GENZ G", "Boys", "Girls", "Kids"];
+const categories: Category[] = ["All", "Men", "Women", "GEN G", "Boys", "Girls", "Kids"];
 
 const items = [
   /* ═══════════════ MEN (10) ═══════════════ */
@@ -64,16 +64,16 @@ const items = [
   { name: "Pinklet",     brand: "Titan Nebula",   tag: "Love Edition",     desc: "A love story, written in rose gold.",            price: "₹ 52,500",   img: pinkletImg, code: "W11", id: "pinklet",    category: "Women" as Category },
 
   /* ═══════════════ GENZ G (10) ═══════════════ */
-  { name: "Smart Vibe",   brand: "Titan",          tag: "Smart",            desc: "Next-gen tech for the digital native.",         price: "₹ 15,900",   img: genzVibe,  code: "Z01", id: "smart-vibe",    category: "GENZ G" as Category },
-  { name: "Matrix",       brand: "Titan",          tag: "Digital",          desc: "Retro-futuristic digital display.",             price: "₹ 7,500",    img: genzMatrix, code: "Z02", id: "matrix",        category: "GENZ G" as Category },
-  { name: "Neon Flux",    brand: "Titan",          tag: "Modern",           desc: "Glow-in-the-dark neon accents.",                price: "₹ 6,200",    img: genzNeon,   code: "Z03", id: "neon-flux",     category: "GENZ G" as Category },
-  { name: "Connected Pro",brand: "Titan",          tag: "Smart",            desc: "Ultimate connectivity. Zero compromise.",       price: "₹ 21,500",   img: genzPro,   code: "Z04", id: "connected-pro", category: "GENZ G" as Category },
-  { name: "Pixel Pulse",  brand: "Titan",          tag: "Smart",            desc: "Every beat tracked. Every goal met.",           price: "₹ 12,800",   img: genzPulse,   code: "Z05", id: "pixel-pulse",   category: "GENZ G" as Category },
-  { name: "Aura",         brand: "Titan",          tag: "Modern",           desc: "Minimalist design for the aesthetic-driven.",   price: "₹ 9,400",    img: genzAura,    code: "Z06", id: "aura",          category: "GENZ G" as Category },
-  { name: "Gravity",      brand: "Titan",          tag: "Smart",            desc: "Defy limits with advanced motion tracking.",     price: "₹ 17,200",   img: genzGravity,   code: "Z07", id: "gravity",       category: "GENZ G" as Category },
-  { name: "Zenith",       brand: "Titan",          tag: "Modern",           desc: "Reach the peak of modern craftsmanship.",       price: "₹ 11,500",   img: genzZenith, code: "Z08", id: "zenith",        category: "GENZ G" as Category },
-  { name: "Vortex",       brand: "Titan",          tag: "Digital",          desc: "Circular digital display. Bold interface.",      price: "₹ 8,900",    img: genzVortex, code: "Z09", id: "vortex",        category: "GENZ G" as Category },
-  { name: "Cyber",        brand: "Titan",          tag: "Smart",            desc: "Wear the future. Control your world.",           price: "₹ 19,900",   img: genzCyber,   code: "Z10", id: "cyber",         category: "GENZ G" as Category },
+  { name: "Smart Vibe",   brand: "Titan",          tag: "Smart",            desc: "Next-gen tech for the digital native.",         price: "₹ 15,900",   img: genzVibe,  code: "Z01", id: "smart-vibe",    category: "GEN G" as Category },
+  { name: "Matrix",       brand: "Titan",          tag: "Digital",          desc: "Retro-futuristic digital display.",             price: "₹ 7,500",    img: genzMatrix, code: "Z02", id: "matrix",        category: "GEN G" as Category },
+  { name: "Neon Flux",    brand: "Titan",          tag: "Modern",           desc: "Glow-in-the-dark neon accents.",                price: "₹ 6,200",    img: genzNeon,   code: "Z03", id: "neon-flux",     category: "GEN G" as Category },
+  { name: "Connected Pro",brand: "Titan",          tag: "Smart",            desc: "Ultimate connectivity. Zero compromise.",       price: "₹ 21,500",   img: genzPro,   code: "Z04", id: "connected-pro", category: "GEN G" as Category },
+  { name: "Pixel Pulse",  brand: "Titan",          tag: "Smart",            desc: "Every beat tracked. Every goal met.",           price: "₹ 12,800",   img: genzPulse,   code: "Z05", id: "pixel-pulse",   category: "GEN G" as Category },
+  { name: "Aura",         brand: "Titan",          tag: "Modern",           desc: "Minimalist design for the aesthetic-driven.",   price: "₹ 9,400",    img: genzAura,    code: "Z06", id: "aura",          category: "GEN G" as Category },
+  { name: "Gravity",      brand: "Titan",          tag: "Smart",            desc: "Defy limits with advanced motion tracking.",     price: "₹ 17,200",   img: genzGravity,   code: "Z07", id: "gravity",       category: "GEN G" as Category },
+  { name: "Zenith",       brand: "Titan",          tag: "Modern",           desc: "Reach the peak of modern craftsmanship.",       price: "₹ 11,500",   img: genzZenith, code: "Z08", id: "zenith",        category: "GEN G" as Category },
+  { name: "Vortex",       brand: "Titan",          tag: "Digital",          desc: "Circular digital display. Bold interface.",      price: "₹ 8,900",    img: genzVortex, code: "Z09", id: "vortex",        category: "GEN G" as Category },
+  { name: "Cyber",        brand: "Titan",          tag: "Smart",            desc: "Wear the future. Control your world.",           price: "₹ 19,900",   img: genzCyber,   code: "Z10", id: "cyber",         category: "GEN G" as Category },
 
   /* ═══════════════ BOYS (10) ═══════════════ */
   { name: "Casual",       brand: "Titan",          tag: "Youth",            desc: "Bold, vivid, made for movement.",               price: "₹ 6,800",    img: boysCasual, code: "B01", id: "casual",        category: "Boys" as Category },
@@ -223,7 +223,7 @@ function CollectionCard({ item: it, index: i }: { item: CardItem; index: number 
     All:    "",
     Men:    "bg-blue-500/10 text-blue-400 border-blue-500/30",
     Women:  "bg-pink-500/10 text-pink-400 border-pink-500/30",
-    "GENZ G": "bg-indigo-500/10 text-indigo-400 border-indigo-500/30",
+    "GEN G": "bg-indigo-500/10 text-indigo-400 border-indigo-500/30",
     Boys:   "bg-cyan-500/10 text-cyan-400 border-cyan-500/30",
     Girls:  "bg-purple-500/10 text-purple-400 border-purple-500/30",
     Kids:   "bg-amber-500/10 text-amber-400 border-amber-500/30",
